@@ -1,0 +1,33 @@
+{
+    "editor.rulers": [120],
+    "cSpell.dictionaries": ["en-gb"],
+    "cSpell.diagnosticLevel": "Hint",
+    "cSpell.words": [
+        "antimeridian",
+        "astype",
+        "bedmachine",
+        "cmap",
+        "colorbar",
+        "CPOM",
+        "dataframe",
+        "dtype",
+        "Earthwave",
+        "ENVEO",
+        "fluxmaps",
+        "geotiff",
+        "glambie",
+        "gsutil",
+        "heatmaps",
+        "heightmap",
+        "normalise",
+        "pytest",
+        "rasterio",
+        "viridis",
+        "Virtuagraphics"
+    ],
+    "workbench.colorCustomizations": {     
+        // will underline the entire word with dots in your chosen color
+        "editorHint.foreground": "#f000",
+        "editorHint.border": "#00ff66"
+      }
+}

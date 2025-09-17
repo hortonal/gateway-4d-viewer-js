@@ -1,0 +1,7 @@
+name = "gateway-4d-viewer-js"
+compatibility_date = "2024-09-21"
+main = "src/index.ts"
+[[r2_buckets]]
+binding = 'R2_BUCKET' # <~ valid JavaScript variable name
+bucket_name = 'deepesdl'
+preview_bucket_name = 'deepesdl'
